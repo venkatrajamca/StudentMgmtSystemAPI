@@ -1,0 +1,1 @@
+This Project working for my Interview preparation. I Used this project .NET Core, Web API, SQL Server and Angular as frontend with using in the Entity Framework. This Project is simple work flow and all are easily understanding the project and easily lean concepts.
